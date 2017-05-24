@@ -55,6 +55,7 @@ Kim raised the question about the efford to put PyPI onto a new infrastructure (
 
 # Schedule of regular Feedback rounds
 
-We agreed to always meet Wednesdays at 17:00 UTC (12:00 CDT, 19:00 CSET, 22:30 IST)
+We agreed to always meet Wednesdays at 17:00 UTC (12:00 CDT, 19:00 CSET, 22:30 IST) via github:
+https://hangouts.google.com/hangouts/_/plone.org/gsoc-projectimprovementofploneorg
 
 # Meeting finished at 17:45 UTC
