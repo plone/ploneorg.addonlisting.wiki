@@ -1,4 +1,6 @@
-# Meeting started at: 16:50 UTC 
+_Meeting started at: 16:50 UTC_
+
+---
 
 This is the first official Feedback round in the Google Summer of Code Project to Improve plone.org, we did had a very short introduction round. We agreed on calling ourself with first name / nick names:
 
@@ -58,4 +60,6 @@ Kim raised the question about the efford to put PyPI onto a new infrastructure (
 We agreed to always meet Wednesdays at 17:00 UTC (12:00 CDT, 19:00 CSET, 22:30 IST) via github:
 https://hangouts.google.com/hangouts/_/plone.org/gsoc-projectimprovementofploneorg
 
-# Meeting finished at 17:45 UTC
+---
+
+_Meeting finished at 17:45 UTC_
