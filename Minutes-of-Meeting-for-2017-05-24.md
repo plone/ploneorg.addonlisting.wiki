@@ -55,6 +55,8 @@ Alex explained the existing schema and ties to PyPI and PyPI classifiers (https:
 
 Kim raised the question about the efford to put PyPI onto a new infrastructure (https://pypi.python.org/ --> https://pypi.org/). As far as we know the data structure of Python Packages (eggs) stays the same and the new Warehouse did keep the old JSON API, so that would not be any problem, maybe the url has to be adjust.
 
+XML-RPC API: https://github.com/pypa/warehouse/blob/master/docs/api-reference/xml-rpc.rst
+
 # Schedule of regular Feedback rounds
 
 We agreed to always meet Wednesdays at 17:00 UTC (12:00 CDT, 19:00 CSET, 22:30 IST) via github:
