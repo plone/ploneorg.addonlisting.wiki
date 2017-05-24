@@ -3,3 +3,6 @@
 
 **Weekly Reports**
 * [Week-1](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-1)
+
+**Minutes of Meetings**
+* [2017-05-24](https://github.com/plone/ploneorg.addonlisting/wiki/mom-2017-05-24)
