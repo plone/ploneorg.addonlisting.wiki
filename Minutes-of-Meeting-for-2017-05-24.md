@@ -55,13 +55,13 @@ Alex explained the existing schema and ties to PyPI and PyPI classifiers (https:
 
 ### Potential new PyPI 
 
-Kim raised the question about the effort to put PyPI onto a new infrastructure (https://pypi.python.org/ --> https://pypi.org/). As far as we know, the data structure of Python packages (eggs) stays the same and the new warehouse has kept the old JSON API, so that should not present any problem (only the URL might have to be adjusted).
+Kim raised the question about the effort to put PyPI onto a new infrastructure (https://pypi.python.org/ --> https://pypi.org/). As far as we know, the data structure of Python packages (eggs) stays the same and the new warehouse has kept the old JSON API (https://pypi.python.org/pypi/Plone/json), so that should not present any problem (only the URL might have to be adjusted).
 
 XML-RPC API: https://github.com/pypa/warehouse/blob/master/docs/api-reference/xml-rpc.rst
 
 # Schedule of regular feedback rounds
 
-We agreed to meet on Wednesdays at 17:00 UTC (12:00 CDT, 19:00 CSET, 22:30 IST) via Google Hangouts:
+We agreed to meet on Wednesdays at 17:00 UTC (12:00 CDT, 19:00 CEST, 22:30 IST) via Google Hangouts:
 https://hangouts.google.com/hangouts/_/plone.org/gsoc-projectimprovementofploneorg
 
 ---
