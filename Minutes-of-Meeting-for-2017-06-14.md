@@ -26,7 +26,22 @@ Alexander did show how the current BrowserViews for updating work:
 
 Steps to reproduce:
 
+* create a Plone Portal so that http://localhost:8080/Plone is avaliable
+* Install ploneorg.addonlisting
+* create a AddOnFolder (important fields: )
+  
+  * title: Add-Ons --> will generate the url http://localhost:8080/Plone/add-ons
+  * Framework Name
+  * PyPI classifiers to query on: "Framework :: Plone" or "Framework :: Plone :: 5.0" (without ")
+  * Add-on Categories (you need at least one line): Theme
 
+* call http://localhost:8080/Plone/add-ons/update_listing to search for all tagged addons on pypi and create corresponding AddOn s in the folder, attentions those are just created but without content. attentions that are currently almost 3000.
+
+* call http://localhost:8080/Plone/add-ons/<addon name>/update to fill addon with actual data from pypi.
+
+There are some steps not implemented at the moment that makes it easier to work with:
+AddOn and AddOnFolder are currently not showing in the navigation, enable them via controlpanel
+Also you have to enable in the markup control panel the text/restructedtext to show the pypi data transformed.
 
 # Organisationals 
 
