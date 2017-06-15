@@ -14,7 +14,7 @@ Feedback Meeting mid on Coding Week 2
 
 Pavi making progress with BrowserViews but struggling with CSS and JS inclusion techniques in Plone.
 
-Kim recommends that is important to keep momentum by implementing now using simple methods and revise later.
+Kim recommends that is important to keep momentum by implementing now using simple methods and revising later using "correct" methods.
 
 Alexander will give some examples how to include CSS and JS easily for development, by pushing to the current branch.
 
@@ -40,8 +40,10 @@ Steps to reproduce:
 * call http://localhost:8080/Plone/add-ons/\<addon name\>/update to fill addon with actual data from pypi.
 
 There are some manual steps currently required:
-AddOn and AddOnFolder are currently not showing in the navigation; enable them via control panel
-Also you have to enable in the markup control panel the text/restructedtext to show the pypi data transformed.
+
+* AddOn and AddOnFolder are currently not showing in the navigation; enable them via control panel
+
+* Also you have to enable in the markup control panel the text/restructedtext to show the pypi data transformed.
 
 # Organisational 
 
