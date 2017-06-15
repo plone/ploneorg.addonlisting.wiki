@@ -8,7 +8,7 @@ Attendees:
 
 ---
 
-Feedback Meeting mid on Coding Week 2
+Feedback Meeting mid on Coding Week 3
 
 # Status
 
