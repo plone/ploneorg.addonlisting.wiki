@@ -37,7 +37,7 @@ Steps to reproduce:
 
 * call http://localhost:8080/Plone/add-ons/update_listing to search for all tagged addons on pypi and create corresponding AddOns in the folder; those are created without content (there are currently almost 3000).
 
-* call http://localhost:8080/Plone/add-ons/\<addon name>/update to fill addon with actual data from pypi.
+* call http://localhost:8080/Plone/add-ons/\<addon name\>/update to fill addon with actual data from pypi.
 
 There are some manual steps currently required:
 
