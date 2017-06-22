@@ -15,7 +15,7 @@ Files involved: browser/templates/folder_view.pt, browser/static/addonlist.css, 
 Added html, css and jquery for multiselect dropdown for filtering.  
 Files involved: browser/templates/folder_view.pt, browser/static/addonlist.css, browser/static/filter.js
 
-
+current state:[[images/listing.png]]
 
 problem: not able to import registered resource into template. css and js not being applied when registered as a resource.
 
