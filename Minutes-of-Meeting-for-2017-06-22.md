@@ -40,4 +40,4 @@ Next Meeting Wednesday 28.06.2017 17:00 UTC
 
 ---
 
-_Meeting closed at: 18:00 UTC_
+_Meeting closed at: 17:35 UTC_
