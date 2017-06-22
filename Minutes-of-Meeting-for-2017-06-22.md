@@ -1,0 +1,42 @@
+_Meeting started at: 17:00 UTC_
+
+Attendees:
+
+* Alexander
+* Kim
+* Pavi
+
+---
+
+Feedback Meeting mid on Coding Week 4 (2017-06-19 - 2017-06-23)
+
+# Status
+
+Pavi has written her [mid week report](https://github.com/plone/ploneorg.addonlisting/wiki/week-4), nice screenshot of the current state and work report.
+
+There are problems with the JavaScript and CSS registry, we will reach out to someone in the Plone Community who is more familiar with the front end stack to ask for help. 
+
+There are a few Plone specific JavaScript Helpers that coudl help with the modal dialog:
+
+
+For the image here is a example:
+
+`<figure tal:define="scales addon/@@images;
+                     image python: scales.scale('image', scale='thumb');"
+         tal:condition="image">
+  <img tal:replace="structure python:image.tag() if image else None"/>
+  <figcaption tal:content="addon/image_caption">Caption</figcaption>
+ </figure>`
+
+
+
+
+# Organisational 
+
+* Next week is first Evaluation Phase. So far the progress seems good, the question for evaluation are ok, I will give a pass for the first phase, but you should at least push one per
+
+Next Meeting Wednesday 28.06.2017 17:00 UTC
+
+---
+
+_Meeting closed at: 18:00 UTC_
