@@ -17,16 +17,17 @@ Pavi has written her [mid week report](https://github.com/plone/ploneorg.addonli
 There are problems with the JavaScript and CSS registry, we will reach out to someone in the Plone Community who is more familiar with the front end stack to ask for help. 
 
 There are a few Plone specific JavaScript Helpers that coudl help with the modal dialog:
-
+* https://docs.plone.org/4/en/develop/addons/javascript.html
+* https://docs.plone.org/4/en/develop/addons/javascript.html#id11
 
 For the image here is a example:
 
-`<figure tal:define="scales addon/@@images;
-                     image python: scales.scale('image', scale='thumb');"
-         tal:condition="image">
-  <img tal:replace="structure python:image.tag() if image else None"/>
-  <figcaption tal:content="addon/image_caption">Caption</figcaption>
- </figure>`
+    <figure tal:define="scales addon/@@images;
+                        image python: scales.scale('image', scale='thumb');"
+            tal:condition="image">
+        <img tal:replace="structure python:image.tag() if image else None"/>
+        <figcaption tal:content="addon/image_caption">Caption</figcaption>
+     </figure>
 
 
 
