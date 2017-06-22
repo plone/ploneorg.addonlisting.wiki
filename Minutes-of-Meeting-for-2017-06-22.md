@@ -14,7 +14,7 @@ Feedback Meeting mid on Coding Week 4 (2017-06-19 - 2017-06-23)
 
 Pavi has written her [mid week report](https://github.com/plone/ploneorg.addonlisting/wiki/week-4), nice screenshot of the current state and work report.
 
-There are problems with the JavaScript and CSS registry, we will reach out to someone in the Plone Community who is more familiar with the front end stack to ask for help. After a short screen shared session we do see a few problems and seems to get that resolved.
+Pavi encountered what she initially thought was a problem with the JavaScript registry but after a screen sharing session we observed that the JS registry was correctly serving her JS, and then we found and resolved the problem, which was the result of a changed CSS ID.
 
 There are a few Plone specific JavaScript Helpers that could help with the modal dialog:
 * http://plone.github.io/mockup/dev/#pattern/modal
