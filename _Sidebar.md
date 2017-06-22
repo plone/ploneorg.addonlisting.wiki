@@ -12,6 +12,7 @@
 * [Week-1](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-1)
 * [Week-2](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-2)
 * [Week-3](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-3)
+* [Week-4 mid](https://github.com/plone/ploneorg.addonlisting/wiki/week-4)
 
 **Minutes of Meetings**
 * [2017-05-24](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-05-24)
