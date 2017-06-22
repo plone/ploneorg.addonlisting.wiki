@@ -1,3 +1,5 @@
+15th june to 21st june
+
 Added custom indexes of fields for implementing sort queries and added conditions for fetching curated add-ons and avoiding blacklisted add-ons.  
 Files involved: browser/views.py, profile/default/catalog.xml
 
