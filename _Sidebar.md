@@ -20,3 +20,4 @@
 * [2017-06-07](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-07)
 * [2017-06-14](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-14)
 * [2017-06-22](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-22)
+* [2017-06-28](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-28)
