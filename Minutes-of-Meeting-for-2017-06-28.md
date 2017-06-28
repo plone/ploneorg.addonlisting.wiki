@@ -26,7 +26,7 @@ Alexander requested to review the rating question together as it is important to
 
 ## Discussion on Schedule and Goals
 
-We reviewed schedule, seeing that we are a bit behind the schedule, as tests and documentation still seems to be missing, and there was no time for review the current commits ( just happen less than 1 hour before meeting). We as mentors don't see any larger problems that Pavi will not be able to complete the project, as she is learning very fast and doing good work, so no need to adjust the goals at the moment.
+We reviewed schedule, seeing that we are a bit behind the schedule, as tests and documentation still seems to be missing, and there was no time for review the current commits (just happen less than 1 hour before meeting). We as mentors don't see any larger problems that Pavi will not be able to complete the project, as she is learning very quickly and doing good work, so no need to adjust the goals at the moment.
 
 ## Discussion on Expectations and Procedures
 
@@ -37,11 +37,11 @@ The mentors needs to be informed of progress.
 
 # Questions and Answers
 
-Few points about discussion if the usage of two different vocabularies for two almost same fields are useful. Alexander has implemented that in first hand after a discussion with others before. From our point of view today that was a bad idea and should be changed to use the same vocabulary, as one is the data from PyPI and the other field is the overwrite for an curated addon. 
+Few points about discussion if there is a need for two separate vocabularies for two almost identical fields (pypi_current_state and current_state, the manual override value for curated add-ons). Alexander implemented it some time ago based on others' advice but from our point of view today the two fields should be changed to use the same vocabulary.  
 
 # Organisational Part 2:
 
-* Midsummer Sprint Finland opportunity to discuss in larger audience some of the Projects questions. we will schedule the next meeting so that this group could give you a direct feedback, therefore it is necessary to move the time earlier. We will discuss the actual timeslot netx week via gitter.
+* The upcoming Midsummer Sprint Finland is an excellent opportunity to discuss with a larger group some of the project's questions. We will schedule the next meeting so that this group could give Pavi direct feedback, therefore it is necessary to move the time earlier. We will discuss the actual timeslot next week via Gitter.
 
 ---
 
