@@ -14,7 +14,7 @@ Feedback Meeting mid on Coding Week 5 (2017-06-27 - 2017-07-03)
 
 Pavi reported that she has been sick this week with fever, so no daily update for that time.
 
-Pavi thinks she is ready with the basic browser views including filter possibilities. Open for now is the finalized styling to also move the filter components to the right.
+Pavi thinks she is ready with the basic browser views including filter possibilities. ![Filter Browser View](https://files.gitter.im/plone/ploneorg.addonlisting/4GAN/filter.png) Open for now is the finalized styling to also move the filter components to the right.
 
 Pavi has already started with the CLI parts. There are questions about the current state of the existing implementation and what is needed. Alex mention that cli.py is a wrapper around existing methods in utils.py that will update the addon listing are also used by the corresponding browser views. The necessary entry points in setup.py and definition of cli arguments are completely missing at the moment. plone.versioncheck could be a good starting point to look at to see how cli scripts could be written.
 
@@ -45,4 +45,4 @@ Few points about discussion if the usage of two different vocabularies for two a
 
 ---
 
-_Meeting closed at: 18: UTC_
+_Meeting closed at: 18:00 UTC_
