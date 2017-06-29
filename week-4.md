@@ -23,7 +23,7 @@ File: profiles/default/catalog.xml
 Modified search queries to include new indexes and changed widgets, CSS for filtering.
 File: browser/views.py, browser/static/addonlist.css, model/filter_form.xml
 
-Listing with filter:
+Listing with filter:[[images/filter.png]]
 
 Documentation read :
 * https://docs.plone.org/adapt-and-extend/theming/resourceregistry.html
