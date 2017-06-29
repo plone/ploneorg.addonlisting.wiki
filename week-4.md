@@ -28,5 +28,5 @@ Listing with filter:[[images/filter.png]]
 Documentation read :
 * https://docs.plone.org/adapt-and-extend/theming/resourceregistry.html
 * https://docs.plone.org/external/plone.app.dexterity/docs/advanced/static-resources.html
-* https://docs.plone.org/adapt-and-extend/theming/resourceregistry.html
+* https://docs.plone.org/develop/plone/forms/z3c.form.html
 * https://training.plone.org/5/javascript/exercises/1.html
