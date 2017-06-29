@@ -1,4 +1,4 @@
-15th june to 21st june
+15th june to 23st june
 
 Added custom indexes of fields for implementing sort queries and added conditions for fetching curated add-ons and avoiding blacklisted add-ons.  
 Files involved: browser/views.py, profile/default/catalog.xml
@@ -17,7 +17,13 @@ Files involved: browser/templates/folder_view.pt, browser/static/addonlist.css, 
 
 current state:[[images/listing.png]]
 
-problem: not able to import registered resource into template. css and js not being applied when registered as a resource.
+added more indexes for filtering and made them KeywordIndex to allow querying multiple values from the list.
+File: profiles/default/catalog.xml
+
+Modified search queries to include new indexes and changed widgets, CSS for filtering.
+File: browser/views.py, browser/static/addonlist.css, model/filter_form.xml
+
+Listing with filter:
 
 Documentation read :
 * https://docs.plone.org/adapt-and-extend/theming/resourceregistry.html
