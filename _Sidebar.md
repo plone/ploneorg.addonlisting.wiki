@@ -2,7 +2,7 @@
 * [Home](https://github.com/plone/ploneorg.addonlisting/wiki)
 
 **Daily Reports**
-* [Jun 8th](https://github.com/plone/ploneorg.addonlisting/wiki/report---08-06-2017)
+* [Jun 8th](https://github.com/plone/ploneorg.addonlisting/wiki/Report-08-06-2017)
 * [Jun 9th](https://github.com/plone/ploneorg.addonlisting/wiki/Report-09-06-2017)
 * [Jun 12th](https://github.com/plone/ploneorg.addonlisting/wiki/Report-12-06-2017)
 * [Jun 13th](https://github.com/plone/ploneorg.addonlisting/wiki/Report-13-06-2016)
@@ -13,7 +13,7 @@
 * [Week-1](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-1)
 * [Week-2](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-2)
 * [Week-3](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-3)
-* [Week-4](https://github.com/plone/ploneorg.addonlisting/wiki/week-4)
+* [Week-4](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-4)
 
 **Minutes of Meetings**
 * [2017-05-24](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-05-24)
