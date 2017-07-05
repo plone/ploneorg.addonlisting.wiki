@@ -7,7 +7,7 @@ The Addon is original created by Alexander Loechel and continiued as a Google Su
 * [Project Idea](https://github.com/plone/ploneorg.addonlisting/wiki/project_idea)
 * [Goals](https://github.com/plone/ploneorg.addonlisting/wiki/goals)
 
-## Concepts 
+## Concepts
 * [Design Concepts](https://github.com/plone/ploneorg.addonlisting/wiki/design_concepts)
 
 ## Reports
@@ -24,3 +24,4 @@ The Addon is original created by Alexander Loechel and continiued as a Google Su
 * [2017-06-14](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-14)
 * [2017-06-22](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-22)
 * [2017-06-28](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-28)
+* [2017-07-05](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-07-05)
