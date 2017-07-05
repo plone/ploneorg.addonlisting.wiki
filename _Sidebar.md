@@ -1,7 +1,7 @@
-**Wiki**
+# Wiki
 * [Home](https://github.com/plone/ploneorg.addonlisting/wiki)
 
-**Daily Reports**
+## Daily Reports
 * [Jun 8th](https://github.com/plone/ploneorg.addonlisting/wiki/Report-08-06-2017)
 * [Jun 9th](https://github.com/plone/ploneorg.addonlisting/wiki/Report-09-06-2017)
 * [Jun 12th](https://github.com/plone/ploneorg.addonlisting/wiki/Report-12-06-2017)
@@ -9,16 +9,17 @@
 * [Jun 14th](https://github.com/plone/ploneorg.addonlisting/wiki/Report-14-06-2017)
 * [July 3rd](https://github.com/plone/ploneorg.addonlisting/wiki/Report-03-07-2017)
 
-**Weekly Reports**
+## Weekly Reports
 * [Week-1](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-1)
 * [Week-2](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-2)
 * [Week-3](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-3)
 * [Week-4](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-4)
 
-**Minutes of Meetings**
+## Minutes of Meetings
 * [2017-05-24](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-05-24)
 * [2017-05-31](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-05-31)
 * [2017-06-07](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-07)
 * [2017-06-14](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-14)
 * [2017-06-22](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-22)
 * [2017-06-28](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-28)
+* [2017-07-05](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-07-05)
