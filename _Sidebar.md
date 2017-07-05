@@ -8,6 +8,7 @@
 * [Jun 13th](https://github.com/plone/ploneorg.addonlisting/wiki/Report-13-06-2016)
 * [Jun 14th](https://github.com/plone/ploneorg.addonlisting/wiki/Report-14-06-2017)
 * [July 3rd](https://github.com/plone/ploneorg.addonlisting/wiki/Report-03-07-2017)
+* [July 4th](https://github.com/plone/ploneorg.addonlisting/wiki/Report-04-07-2017)
 
 ## Weekly Reports
 * [Week-1](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-1)
