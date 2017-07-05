@@ -32,6 +32,13 @@ Also it should have a Link to a filtered view, where the Filters could be applie
 
 Also the Addon Browser View should be enhanced to meet the draft.
 
+Other Ideas could be taken from:
+
+* https://trypyramid.com/resources-extending-pyramid.html
+* https://www.odoo.com/apps/modules
+* https://extensions.joomla.org/ https://extensions.joomla.org/category/social-web/
+
+
 # Organisational
 
 Next Meeting is tomorrow 2017-07-06 08:00 UTC, where Pavi should present the Idea and current planned fields / Behaviours for ploneorg.releasesecurityinfo Content Types to Eric Steele (Plone Release Manager and target user of that Addon - Edit Part).
