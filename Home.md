@@ -3,7 +3,24 @@
 This Repository did hold an Addon for the Plone.org Project Page.
 The Addon is original created by Alexander Loechel and continiued as a Google Summer of Code Project by K C Pavithira Reddy.
 
-[Project Idea](https://github.com/plone/ploneorg.addonlisting/wiki/project_idea)
-[Goals](https://github.com/plone/ploneorg.addonlisting/wiki/goals)
+## GSoC Project Description
+* [Project Idea](https://github.com/plone/ploneorg.addonlisting/wiki/project_idea)
+* [Goals](https://github.com/plone/ploneorg.addonlisting/wiki/goals)
 
-[Design Concepts](https://github.com/plone/ploneorg.addonlisting/wiki/design_concepts)
+## Concepts 
+* [Design Concepts](https://github.com/plone/ploneorg.addonlisting/wiki/design_concepts)
+
+## Reports
+### Weekly Reports
+* [Week-1](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-1)
+* [Week-2](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-2)
+* [Week-3](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-3)
+* [Week-4](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-4)
+
+### Minutes of Meetings (Weekly Feedback Discussion GSoC Mentor with Student)
+* [2017-05-24](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-05-24)
+* [2017-05-31](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-05-31)
+* [2017-06-07](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-07)
+* [2017-06-14](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-14)
+* [2017-06-22](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-22)
+* [2017-06-28](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-06-28)
