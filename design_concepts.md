@@ -3,6 +3,8 @@
 ## Initial Mockups by Pavi
 
 
+[[images/draft_addonfolder_listing.png]]
+[[images/draft_addon.png]]
 
 
 ## Work in Progress - Screenshots (Pavi)
