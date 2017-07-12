@@ -22,6 +22,7 @@ changed schema of release, releasefolder, releaseseries according to specificati
 
 files involved: models/release.xml, models/releasefolder.xml, models/releaseseries.xml
 
+started with changes for browserviews of addonfolder as per specifications in [wiki](https://github.com/plone/ploneorg.addonlisting/wiki/design_concepts)
 
 Documentation read:  
 * https://blog.niteoweb.com/write-a-plone-cli-maintenance-script/
