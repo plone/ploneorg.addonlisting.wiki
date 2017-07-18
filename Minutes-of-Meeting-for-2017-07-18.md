@@ -18,6 +18,8 @@ Feedback Meeting mid on Coding Week 8 (2017-07-18 - 2017-07-24)
 
 * Pavi reported that she now has a file watcher for isort and flake8 errors so that the problems / debugging of errors ther did not take long anymore and will be directly found.
 
+* Review of Timeline: We are behinde schedule, Week 8 was intend as backup week and is now needed to get the promissed work of Week 6 / 7 done, as the browser views and tests needed to be implemented. Alexander also reminds that Pavi should also enhance the browser views for addonlisting.
+
 
 # Organisational
 
