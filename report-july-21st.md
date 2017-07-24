@@ -1,4 +1,3 @@
-July 21st
 
 added a base view for addonfolder with categories displaying 10 items each.  
 file involved:
