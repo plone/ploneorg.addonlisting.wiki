@@ -17,6 +17,7 @@ pushed commits to 'views' branch of ploneorg.addonlisting
 to be completed:
 * search functionality in filter_view
 * 'view all' button of base_view leading to filter_view
+* modal view of add-on
 
 current status:  
 filter_view
