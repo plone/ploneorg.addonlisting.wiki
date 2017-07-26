@@ -18,7 +18,7 @@ to be completed:
 * search functionality in filter_view
 * 'view all' button of base_view leading to filter_view
 
-current status:
+current status:  
 filter_view
 [[images/filter_view.png]]
 [[images/filter_view1.png]]
