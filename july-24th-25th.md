@@ -12,7 +12,8 @@ files involved:
 * browser/static/addonlist.js
 * browser/static/addonlist.css
 
-pushed commits to 'views' branch of ploneorg.addonlisting
+pushed commits to 'views' branch of ploneorg.addonlisting and opened a PR at https://github.com/plone/ploneorg.addonlisting/pull/22
+
 
 to be completed:
 * search functionality in filter_view
