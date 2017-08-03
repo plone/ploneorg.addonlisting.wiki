@@ -26,7 +26,7 @@ Feedback Meeting mid on Coding Week 10 (2017-08-01 - 2017-08-07)
 
 # Organisational
 
-* Last Coding Period, discussed the final submission email. Alex and Kim will try to figure out if one submitted link will suffice. We could do a summary page on the addonlisting wiki that will show all the code repositories.
+* Last Coding Period, discussed the final submission email. Alex and Kim will try to figure out if one submitted link will suffice. We could do a summary page on the addonlisting wiki that will show all the code repositories. (Follow up note: this documentation https://developers.google.com/open-source/gsoc/help/work-product explains they expect some kind of blog post that lists and includes links to all code contributions, so one link is enough).
 
 Next Meeting Wednesday 09.08.2017 17:00 UTC
 
