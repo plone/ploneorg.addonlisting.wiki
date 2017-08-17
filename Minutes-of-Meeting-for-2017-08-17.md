@@ -38,6 +38,7 @@ Feedback Meeting mid on Coding Week 12 (2017-08-15 - 2017-08-22)
 
 # Organisational
 
+Next week is the final Week with submission of the final report by GSoC students. Pavi should work on the Final Submission Report (https://github.com/plone/ploneorg.addonlisting/wiki/Final-Submission-Report) 
 
 Next Meeting Wednesday 23.08.2017 17:00 UTC
 
