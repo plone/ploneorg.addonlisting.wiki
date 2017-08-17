@@ -39,9 +39,11 @@ Feedback Meeting mid on Coding Week 12 (2017-08-15 - 2017-08-22)
 # Organisational
 
 * The final report page to be filled in by Pavi will be at https://github.com/plone/ploneorg.addonlisting/wiki/Final-Submission-Report 
+* Looking at the timeline next week is final week with submission and student evaluations.
+  Therefore we do two meetings Wednesday 23 and Sunday 27 to give as much feedback as possible.
 
-Next Meeting Wednesday 23.08.2017 17:00 UTC
+Next Meetings Wednesday 23.08.2017 17:00 UTC and Sunday 27.08.2017 17:00 UTC
 
 ---
 
-_Meeting closed at: 17:30 UTC_
+_Meeting closed at: 20:15 UTC_
