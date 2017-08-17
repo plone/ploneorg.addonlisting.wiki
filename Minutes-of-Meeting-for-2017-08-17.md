@@ -24,7 +24,17 @@ Feedback Meeting mid on Coding Week 12 (2017-08-15 - 2017-08-22)
   
     TypeError: ('__init__() takes exactly 2 arguments (1 given)', <class 'wadllib.iso_strptime.TimeZone'>, ())
 
---> 
+--> Alexander sees pickle errors on that, that could happen on schema changes, best way is to start over with a new portal.
+
+* release content type has releasedate field and releaseseries content type has boolean fields for security and maintenance. The json fields include both releasedate and security, maintenance fields. The information of which content types should be displayed in json view?
+
+--> JSON View lists only Releases, but those information are obtained from the series.
+
+* should there be any linking between hotfix and vulnerability? because in p.a.vulnerabilities, getAffectedVersions method of hotfix was using version info from vulnerability affected_versions field.
+
+--> the getAffectedVersions of Hotfix is collecting the data from the vulnerabilities. 
+
+* A Hotfix Folder should be added only to a ReleaseFolder
 
 # Organisational
 
