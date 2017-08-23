@@ -33,4 +33,5 @@ The Addon is original created by Alexander Loechel and continiued as a Google Su
 * [2017-08-09](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-08-09)
 * [2017-08-17](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-08-17)
 * [2017-08-23](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-08-23)
+* [2017-08-27](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-08-27)
 
