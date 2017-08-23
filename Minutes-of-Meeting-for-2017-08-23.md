@@ -11,7 +11,8 @@ Feedback Meeting mid on Coding Week 13 / Final Week (2017-08-23 - 2017-08-27)
 
 # Status Report:
 
-* https://github.com/plone/ploneorg.addonlisting/wiki/Final-Submission-Report
+* Pavi drafted https://github.com/plone/ploneorg.addonlisting/wiki/Final-Submission-Report
+* Working on code, Alexanders implementation of version_vocabulary was a bit confusing, as acquisition needed to be understand.
 
 # Questions and Answers
 
