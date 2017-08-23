@@ -6,6 +6,7 @@ The Addon is original created by Alexander Loechel and continiued as a Google Su
 ## GSoC Project Description
 * [Project Idea](https://github.com/plone/ploneorg.addonlisting/wiki/project_idea)
 * [Goals](https://github.com/plone/ploneorg.addonlisting/wiki/goals)
+* [Final Submission Report - GSoC Project](https://github.com/plone/ploneorg.addonlisting/wiki/Final-Submission-Report)
 
 ## Concepts
 * [Design Concepts](https://github.com/plone/ploneorg.addonlisting/wiki/design_concepts)
@@ -31,4 +32,5 @@ The Addon is original created by Alexander Loechel and continiued as a Google Su
 * [2017-08-02](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-08-02)
 * [2017-08-09](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-08-09)
 * [2017-08-17](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-08-17)
+* [2017-08-23](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-08-23)
 
