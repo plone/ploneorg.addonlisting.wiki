@@ -13,7 +13,7 @@ ploneorg.addonlisting creates an add-on listing for Plone.org that is more helpf
 [[images/filter_view.png]]
 [[images/filter_view1.png]]
 
-ploneorg.addonlisting uses cron job to retrieve the add-on listing data from PyPI and store the data locally in Plone. The data is used to update the listings at plone.org. This solves the problem of manually maintaining the add-on list.  
+ploneorg.addonlisting uses cron job(CLI scripts) to retrieve the add-on listing data from PyPI and store the data locally in Plone. The data is used to update the listings at plone.org. This solves the problem of manually maintaining the add-on list.  
 
 usage:  
 **bin/instance -O <portal_id> update_addon_listing < Path to AddOnFolder relative to Zope root >**  
