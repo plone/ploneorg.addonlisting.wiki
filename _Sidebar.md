@@ -1,6 +1,6 @@
 # Wiki
 * [Home](https://github.com/plone/ploneorg.addonlisting/wiki)
-* [Final Submission Report - GSoC Project[(https://github.com/plone/ploneorg.addonlisting/wiki/Final-Submission-Report)
+* [Final Submission Report - GSoC Project](https://github.com/plone/ploneorg.addonlisting/wiki/Final-Submission-Report)
 
 ## Reports
 * [Jun 8th](https://github.com/plone/ploneorg.addonlisting/wiki/Report-08-06-2017)
