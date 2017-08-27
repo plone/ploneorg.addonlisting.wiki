@@ -53,7 +53,7 @@ Related PRs:
 * https://github.com/plone/ploneorg.releasesecurityinfo/pull/3
 * https://github.com/plone/ploneorg.releasesecurityinfo/pull/5
 * https://github.com/plone/ploneorg.releasesecurityinfo/pull/7
-* https://github.com/plone/ploneorg.releasesecurityinfo/pull/8
+* https://github.com/plone/ploneorg.releasesecurityinfo/pull/9
 
 
 ### Organisational details
