@@ -23,6 +23,7 @@ bin/instance -O <portal_id> update_addon_listing <Path to AddOnFolder relative t
 bin/instance -O <portal_id> update_addons <Path to AddOnFolder relative to Zope root>  
 bin/instance -O <portal_id> update_addon <Path to AddOn relative to Zope root>  
 ```
+
 More documentation on usage: https://github.com/plone/ploneorg.addonlisting/blob/master/docs/usage.rst  
 More documentation on schema: https://github.com/plone/ploneorg.addonlisting/blob/master/docs/implementation.rst
 
@@ -38,15 +39,19 @@ Related PRs:
 ## ploneorg.releasesecurityinfo   
   
 The schema for Hotfix,HotfixFolder,release,releaseSeries,releaseFolder,vulnerability were modified according to discussion at https://github.com/plone/ploneorg.releasesecurityinfo/wiki/Content-Type---Schema-Discussion.
-The corresponding interfaces, basic browser views, utils and vocabularies were defined. It also displays a json view of release listing with their corresponding hotfixes, when /hotfix_json is run on a hotfixfolder.
+The corresponding interfaces, basic browser views, utils and vocabularies were defined. 
 
-Ploneorg.releasesecurityinfo also uses CLI script to retrieve releases and releaseseries from plone lauchpad and updates the releasefolder.  
-usage:
+The Release team/manager can update the releasefolder with launchpad data by running /update from releasefolder view.It can also be done via command line script as following
 ```
 bin/instance -O <portal_id> update_releasefolder <Path to releasefolder relative to Zope root>
 ```
+The update would add releaseseries inside releasefolder and releases within corresponding releaseseries.
 
-More documentation on usage: https://github.com/plone/ploneorg.releasesecurityinfo/blob/documentation/docs/usage.rst
+The release team/manager can add a hotfixfolder to releasefolder. 
+Multiple hotfixes can be added to a hotfixfolder and
+multiple vulnerabilities can be added to their corresponding hotfix.
+
+When /hotfix_json is run on a hotfixfolder, a list of releases along with their corresponding hotfixes are displayed in json view.
 
 Related PRs:
 * https://github.com/plone/ploneorg.releasesecurityinfo/pull/1
