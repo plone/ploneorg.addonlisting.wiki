@@ -24,7 +24,7 @@ bin/instance -O <portal_id> update_addons <Path to AddOnFolder relative to Zope 
 bin/instance -O <portal_id> update_addon <Path to AddOn relative to Zope root>  
 ```
 More documentation on usage: https://github.com/plone/ploneorg.addonlisting/blob/master/docs/usage.rst  
-More documentation on implementation: https://github.com/plone/ploneorg.addonlisting/blob/master/docs/implementation.rst
+More documentation on schema: https://github.com/plone/ploneorg.addonlisting/blob/master/docs/implementation.rst
 
 Related PRs:
 * https://github.com/plone/ploneorg.addonlisting/pull/10
