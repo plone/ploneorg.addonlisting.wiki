@@ -1,7 +1,7 @@
 # Welcome to the ploneorg.addonlisting wiki!
 
 This Repository did hold an Addon for the Plone.org Project Page.
-The Addon is original created by Alexander Loechel and continiued as a Google Summer of Code Project by K C Pavithira Reddy.
+The Addon is original created by Alexander Loechel and continued as a Google Summer of Code Project by K C Pavithira Reddy.
 
 ## GSoC Project Description
 * [Project Idea](https://github.com/plone/ploneorg.addonlisting/wiki/project_idea)
@@ -10,13 +10,6 @@ The Addon is original created by Alexander Loechel and continiued as a Google Su
 
 ## Concepts
 * [Design Concepts](https://github.com/plone/ploneorg.addonlisting/wiki/design_concepts)
-
-## Reports
-### Weekly Reports
-* [Week-1](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-1)
-* [Week-2](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-2)
-* [Week-3](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-3)
-* [Week-4](https://github.com/plone/ploneorg.addonlisting/wiki/weekly-report-4)
 
 ### Minutes of Meetings (Weekly Feedback Discussion GSoC Mentor with Student)
 * [2017-05-24](https://github.com/plone/ploneorg.addonlisting/wiki/Minutes-of-Meeting-for-2017-05-24)
