@@ -69,5 +69,5 @@ Related PRs:
 * https://github.com/plone/ploneorg.releasesecurityinfo/pull/9
 
 
-### Organisational details
+## Organisational details
 Links to minutes of meetings of weekly meetings and progress reports at: https://github.com/plone/ploneorg.addonlisting/wiki
