@@ -4,8 +4,12 @@ I worked on two add-ons mainly in this summer:
 * ploneorg.addonlisting - https://github.com/plone/ploneorg.addonlisting/
 * ploneorg.releasesecurityinfo - https://github.com/plone/ploneorg.releasesecurityinfo/
 
-## ploneorg.addonlisting  
+## ploneorg.addonlisting 
 
+### problem addressed:  
+Currently all Plone add-ons are listed at​ ​https://pypi.python.org/pypi (Python Package Index) as they are simple Python eggs. It is a common place to look for Python libraries and Python Framework add-ons but is an uncommon place to look by CMS users/admins. Also, the problem with the current add-on listing being confusing, is explained in this [github issue](https://github.com/plone/ploneorg.core/issues/178). Currently, the addon list has to be manually updated at [github repo](https://github.com/plone/paragon.addons/blob/master/add-ons.html), for it to reflect at https://plone.org/download/add-ons/popular-add-ons and there has been no commit since May 11, 2016. And, it is not an optimal way of keeping the information up-to-date
+ 
+### solution:  
 ploneorg.addonlisting creates an add-on listing for Plone.org that is more helpful to Plone users, in finding relevant add-ons. It has 2 browser views:  
 
 * base_view : displays the first 10 addons under the categories of most downloaded, newly added and curated addons. It has 'view all' buttons which leads to a more detailed filter_view
@@ -38,6 +42,10 @@ Related PRs:
 
 ## ploneorg.releasesecurityinfo   
   
+### problem addressed:  
+The Plone Security team needs to update a separate list in the Plone registry to reflect at https://plone.org/security/hotfixes and they manually mark the security and maintenance status and other details. Also, the implementation of Hotfix and vulnerability content types in plone.app.vulnerabilities, which are currently being used by plone.org are not optimally integrated into the new release process
+
+### solution:  
 The schema for Hotfix,HotfixFolder,release,releaseSeries,releaseFolder,vulnerability were modified according to discussion at https://github.com/plone/ploneorg.releasesecurityinfo/wiki/Content-Type---Schema-Discussion.
 The corresponding interfaces, basic browser views, utils and vocabularies were defined. 
 
