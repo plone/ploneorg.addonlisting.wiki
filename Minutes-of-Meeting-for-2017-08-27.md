@@ -12,7 +12,7 @@ Feedback Meeting End on Coding Week 13 / Final Week (2017-08-23 - 2017-08-27)
 
 # Status Report:
 
-* Pavi drafted https://github.com/plone/ploneorg.addonlisting/wiki/Final-Submission-Report
+* Pavi drafted https://github.com/plone/ploneorg.addonlisting/wiki/Final-Submission-Report---GSoC-2017
 * Alexander merged all open Pull requests
 
 # Organisational
