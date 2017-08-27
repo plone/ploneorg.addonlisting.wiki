@@ -1,3 +1,5 @@
+First of all, I would like to thank my mentors Alexander Loechel and T. Kim Nguyen, Cris Ewing and the plone community for guiding me through the project, helping me rectify my mistakes and most importantly maintaining a friendly and positive atmosphere within the community. I'd also like to thank Albert Casado and Eric Steele for their valuable feedback on the addonlisting browserviews and releasesecurity schema respectively.
+
 I worked on two add-ons mainly in this summer:
 * ploneorg.addonlisting - https://github.com/plone/ploneorg.addonlisting/
 * ploneorg.releasesecurityinfo - https://github.com/plone/ploneorg.releasesecurityinfo/
@@ -16,10 +18,11 @@ ploneorg.addonlisting creates an add-on listing for Plone.org that is more helpf
 ploneorg.addonlisting uses cron job(CLI scripts) to retrieve the add-on listing data from PyPI and store the data locally in Plone. The data is used to update the listings at plone.org. This solves the problem of manually maintaining the add-on list.  
 
 usage:  
-**bin/instance -O <portal_id> update_addon_listing < Path to AddOnFolder relative to Zope root >**  
-**bin/instance -O <portal_id> update_addons < Path to AddOnFolder relative to Zope root >**  
-**bin/instance -O <portal_id> update_addon < Path to AddOn relative to Zope root >**   
-
+```
+    bin/instance -O <portal_id> update_addon_listing <Path to AddOnFolder relative to Zope root> 
+    bin/instance -O <portal_id> update_addons <Path to AddOnFolder relative to Zope root>  
+    bin/instance -O <portal_id> update_addon <Path to AddOn relative to Zope root>  
+```
 More documentation on usage: https://github.com/plone/ploneorg.addonlisting/blob/master/docs/usage.rst  
 More documentation on implementation: https://github.com/plone/ploneorg.addonlisting/blob/master/docs/implementation.rst
 
