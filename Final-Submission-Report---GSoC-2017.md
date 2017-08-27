@@ -46,14 +46,14 @@ usage:
 bin/instance -O <portal_id> update_releasefolder <Path to releasefolder relative to Zope root>
 ```
 
-More documentation on usage: (to be added to docs)
+More documentation on usage: https://github.com/plone/ploneorg.releasesecurityinfo/blob/documentation/docs/usage.rst
 
 Related PRs:
 * https://github.com/plone/ploneorg.releasesecurityinfo/pull/1
 * https://github.com/plone/ploneorg.releasesecurityinfo/pull/3
 * https://github.com/plone/ploneorg.releasesecurityinfo/pull/5
 * https://github.com/plone/ploneorg.releasesecurityinfo/pull/7
-
+* https://github.com/plone/ploneorg.releasesecurityinfo/pull/8
 
 
 ### Organisational details
