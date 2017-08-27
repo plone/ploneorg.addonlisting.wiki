@@ -37,8 +37,14 @@ Related PRs:
 
 ## ploneorg.releasesecurityinfo   
   
-(to be added)  
+The schema for Hotfix,HotfixFolder,release,releaseSeries,releaseFolder,vulnerability were modified according to discussion at https://github.com/plone/ploneorg.releasesecurityinfo/wiki/Content-Type---Schema-Discussion.
+The corresponding interfaces, basic browser views, utils and vocabularies were defined.
 
+Ploneorg.reelasesecurityinfo also uses CLI script to retrieve releases and releaseseries from plone lauchpad and updates the releasefolder.
+usage:
+```
+bin/instance -O <portal_id> update_releasefolder <Path to releasefolder relative to Zope root>
+```
 Related PRs:
 * https://github.com/plone/ploneorg.releasesecurityinfo/pull/1
 * https://github.com/plone/ploneorg.releasesecurityinfo/pull/3
