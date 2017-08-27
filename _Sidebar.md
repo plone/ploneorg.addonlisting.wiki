@@ -2,7 +2,7 @@
 * [Home](https://github.com/plone/ploneorg.addonlisting/wiki)
 * [Final Submission Report - GSoC Project](https://github.com/plone/ploneorg.addonlisting/wiki/Final-Submission-Report---GSoC-2017)
 
-## Reports
+## Progress Reports
 * [May 18](https://github.com/plone/ploneorg.addonlisting/wiki/May-15th-to--18th)
 * [May 26](https://github.com/plone/ploneorg.addonlisting/wiki/May-22th-to-26th)
 * [Jun 5](https://github.com/plone/ploneorg.addonlisting/wiki/Jun-1st-to-5th)
