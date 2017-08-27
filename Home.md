@@ -6,7 +6,7 @@ The Addon is original created by Alexander Loechel and continued as a Google Sum
 ## GSoC Project Description
 * [Project Idea](https://github.com/plone/ploneorg.addonlisting/wiki/project_idea)
 * [Goals](https://github.com/plone/ploneorg.addonlisting/wiki/goals)
-* [Final Submission Report - GSoC Project](https://github.com/plone/ploneorg.addonlisting/wiki/Final-Submission-Report)
+* [Final Submission Report - GSoC Project](https://github.com/plone/ploneorg.addonlisting/wiki/Final-Submission-Report---GSoC-2017)
 
 ## Concepts
 * [Design Concepts](https://github.com/plone/ploneorg.addonlisting/wiki/design_concepts)
