@@ -19,9 +19,9 @@ ploneorg.addonlisting uses cron job(CLI scripts) to retrieve the add-on listing 
 
 usage:  
 ```
-    bin/instance -O <portal_id> update_addon_listing <Path to AddOnFolder relative to Zope root> 
-    bin/instance -O <portal_id> update_addons <Path to AddOnFolder relative to Zope root>  
-    bin/instance -O <portal_id> update_addon <Path to AddOn relative to Zope root>  
+bin/instance -O <portal_id> update_addon_listing <Path to AddOnFolder relative to Zope root> 
+bin/instance -O <portal_id> update_addons <Path to AddOnFolder relative to Zope root>  
+bin/instance -O <portal_id> update_addon <Path to AddOn relative to Zope root>  
 ```
 More documentation on usage: https://github.com/plone/ploneorg.addonlisting/blob/master/docs/usage.rst  
 More documentation on implementation: https://github.com/plone/ploneorg.addonlisting/blob/master/docs/implementation.rst
