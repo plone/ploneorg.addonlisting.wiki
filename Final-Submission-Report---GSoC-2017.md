@@ -69,9 +69,16 @@ The schema for Hotfix,HotfixFolder,release,releaseSeries,releaseFolder,vulnerabi
 The corresponding interfaces, basic browser views, utils and vocabularies were defined. 
 
 The Release team/manager can update the releasefolder with launchpad data by running /update from releasefolder view.It can also be done via command line script as following
+**usage:**
 ```
 bin/instance -O <portal_id> update_releasefolder <Path to releasefolder relative to Zope root>
 ```
+Example:
+In a plone portal with site id Plone, when a release folder of name 'folder1' is added:
+```
+bin/instance -O Plone update_releasefolder Plone/folder1
+```
+
 The update would add releaseseries inside releasefolder and releases within corresponding releaseseries.
 
 The release team/manager can add a hotfixfolder to releasefolder. 
