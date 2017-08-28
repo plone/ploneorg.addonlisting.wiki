@@ -21,7 +21,7 @@ Two main content types namely AddOn and AddOnFolder(Container Type for AddOns) w
 
 ploneorg.addonlisting uses cron job(CLI scripts) to retrieve the add-on listing data from PyPI and store the data locally in Plone. The data is used to update the listings at plone.org. This solves the problem of manually maintaining the add-on list.  
 
-usage:  
+*usage:*  
 For updating the listing with new addons:
 ```
 bin/instance -O <portal_id> update_addon_listing <Path to AddOnFolder relative to Zope root> 
@@ -37,7 +37,7 @@ For updating an individual addon:
 bin/instance -O <portal_id> update_addon <Path to AddOn relative to Zope root>  
 ```
 
-Example:
+Example:  
 In a plone portal with site id Plone, when an add-on folder of name 'add-ons' is added:
 ```
 bin/instance -O Plone update_addon_listing Plone/add-ons
