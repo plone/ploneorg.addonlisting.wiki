@@ -10,7 +10,7 @@ I worked on two add-ons mainly in this summer:
 Currently all Plone add-ons are listed at​ ​https://pypi.python.org/pypi (Python Package Index) as they are simple Python eggs. It is a common place to look for Python libraries and Python Framework add-ons but is an uncommon place to look by CMS users/admins. Also, the problem with the current add-on listing being confusing, is explained in this [github issue](https://github.com/plone/ploneorg.core/issues/178). Currently, the addon list has to be manually updated at [github repo](https://github.com/plone/paragon.addons/blob/master/add-ons.html), for it to reflect at https://plone.org/download/add-ons/popular-add-ons and there has been no commit since May 11, 2016. And, it is not an optimal way of keeping the information up-to-date
  
 ### solution:  
-ploneorg.addonlisting creates an add-on listing for Plone.org that is more helpful to Plone users, in finding relevant add-ons. It has 2 browser views:  
+Two main content types namely AddOn and AddOnFolder(Container Type for AddOns) were defined and the schema for them was modified. ploneorg.addonlisting creates an add-on listing for Plone.org that is more helpful to Plone users, in finding relevant add-ons. It has 2 browser views:  
 
 * base_view : displays the first 10 addons under the categories of most downloaded, newly added and curated addons. It has 'view all' buttons which leads to a more detailed filter_view
 [[images/base_view.png]]
@@ -22,10 +22,29 @@ ploneorg.addonlisting creates an add-on listing for Plone.org that is more helpf
 ploneorg.addonlisting uses cron job(CLI scripts) to retrieve the add-on listing data from PyPI and store the data locally in Plone. The data is used to update the listings at plone.org. This solves the problem of manually maintaining the add-on list.  
 
 usage:  
+For updating the listing with new addons:
 ```
 bin/instance -O <portal_id> update_addon_listing <Path to AddOnFolder relative to Zope root> 
+```
+
+For updating all the addons in the listing:
+```
 bin/instance -O <portal_id> update_addons <Path to AddOnFolder relative to Zope root>  
+```
+
+For updating an individual addon:
+```
 bin/instance -O <portal_id> update_addon <Path to AddOn relative to Zope root>  
+```
+
+Example:
+In a plone portal with site id Plone, when an add-on folder of name 'add-ons' is added:
+```
+bin/instance -O Plone update_addon_listing Plone/add-ons
+```
+when add-on of name 'add-on1' is added to 'add-ons' folder:
+```
+bin/instance -O Plone update_addon Plone/add-ons/add-on1
 ```
 
 More documentation on usage: https://github.com/plone/ploneorg.addonlisting/blob/master/docs/usage.rst  
