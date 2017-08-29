@@ -99,7 +99,7 @@ Related PRs:
 * https://github.com/plone/ploneorg.releasesecurityinfo/pull/10
 
 ## Further work:
-* Iterate upon the browser views for the content types
+* Iterate upon the browser views and documentation.
 * Integrate the add-ons with the addon listing process for plone.org and Plone release process
 
 ## Organisational details
