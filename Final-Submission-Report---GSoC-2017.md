@@ -80,6 +80,7 @@ bin/instance -O Plone update_releasefolder Plone/folder1
 ```
 
 The update would add releaseseries inside releasefolder and releases within corresponding releaseseries.
+[[images/releaseseries.png]]
 
 The release team/manager can add a hotfixfolder to releasefolder. 
 Multiple hotfixes can be added to a hotfixfolder and
