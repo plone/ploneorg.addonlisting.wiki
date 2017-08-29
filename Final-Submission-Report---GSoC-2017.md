@@ -68,7 +68,7 @@ The Plone Security team needs to update a separate list in the Plone registry to
 The schema for Hotfix,HotfixFolder,release,releaseSeries,releaseFolder,vulnerability were modified according to discussion at https://github.com/plone/ploneorg.releasesecurityinfo/wiki/Content-Type---Schema-Discussion.
 The corresponding interfaces, basic browser views, utils and vocabularies were defined. 
 
-The Release team/manager can update the releasefolder with launchpad data by running /update from releasefolder view.It can also be done via command line script as following
+The Release team/manager can update the releasefolder with launchpad data by running /update from releasefolder view.It can also be done via command line script as following  
 **usage:**
 ```
 bin/instance -O <portal_id> update_releasefolder <Path to releasefolder relative to Zope root>
