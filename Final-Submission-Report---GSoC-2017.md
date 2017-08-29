@@ -88,6 +88,7 @@ multiple vulnerabilities can be added to their corresponding hotfix.
 
 When /hotfix_json is run on a hotfixfolder, a list of releases along with their corresponding hotfixes are displayed in json view.
 
+Documentation on schema: https://github.com/plone/ploneorg.releasesecurityinfo/blob/master/docs/implementation.rst  
 Documentation on usage: https://github.com/plone/ploneorg.releasesecurityinfo/blob/master/docs/usage.rst
 
 Related PRs:
